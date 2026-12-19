@@ -3,7 +3,7 @@ services:
     postgresql:
         profiles:
             - infra
-        image: postgres:18.7-trixie@sha256:9f4fd4aa918f52ae3d6f3b687f1de90d8f867cd4d520021545a9a50c120eae3b
+        image: postgres:19.0-trixie@sha256:f8f9045d6c44914ba11f543c384de341695e210d2af440c6b82a409de20a80c6
         container_name: finsplitter-db
         restart: unless-stopped
         healthcheck:
